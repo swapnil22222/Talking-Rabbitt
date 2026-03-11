@@ -11,7 +11,8 @@ st.set_page_config(
 )
 
 # Initialize Groq client
-client = Groq(api_key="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")
+import os
+client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
 
 # Header
 st.markdown("""
